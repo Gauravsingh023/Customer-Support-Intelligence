@@ -1,0 +1,9 @@
+Intent,Definition
+Information Request,Customer requests information
+Complaint,Customer expresses dissatisfaction
+Refund Request,Customer requests a refund
+Cancellation Request,Customer requests cancellation
+Technical Assistance,Customer needs technical help
+Account Update,Customer requests account changes
+Access Recovery,Customer needs account access recovery
+Escalation Request,Customer requests escalation

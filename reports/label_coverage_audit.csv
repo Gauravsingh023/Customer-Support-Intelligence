@@ -1,0 +1,16 @@
+Label Type,Label,Count,Percentage
+Category,Refunds,2633,10.53
+Category,Billing,2622,10.49
+Category,Onboarding & How-To,2560,10.24
+Category,Account Management,2491,9.96
+Category,Authentication & Access,2324,9.3
+Category,Security,2300,9.2
+Category,Data Sync,2155,8.62
+Category,Integrations & API,2148,8.59
+Category,Bugs & Errors,2120,8.48
+Category,Subscription,1841,7.36
+Category,Performance,1806,7.22
+Urgency,Medium,8294,33.18
+Urgency,Low,7231,28.92
+Urgency,High,6548,26.19
+Urgency,Urgent,2927,11.71

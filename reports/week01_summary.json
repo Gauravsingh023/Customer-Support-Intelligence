@@ -1,0 +1,13 @@
+{
+    "Project": "Customer Support Intelligence System",
+    "Week": "Week 01",
+    "Generated On": "2026-12-19 16:12:30",
+    "Dataset Rows": 25000,
+    "Dataset Columns": 37,
+    "Category Column": "category",
+    "Intent Column": null,
+    "Urgency Column": "priority",
+    "Group Column": "customer_group_id",
+    "Train Rows": 20003,
+    "Test Rows": 4997
+}
