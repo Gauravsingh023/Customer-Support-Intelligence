@@ -1,0 +1,13 @@
+{
+    "Project": "Advanced Customer Support Intelligence System",
+    "Week": "Week 02",
+    "Generated_At": "2026-12-23T11:36:34.597605",
+    "Total_Records": 25000,
+    "Cleaned_Records": 25000,
+    "Tickets_With_Negation": 5628,
+    "Speaker_Columns_Available": [],
+    "Privacy_Patterns_Remaining": 0,
+    "Train_Records": 20003,
+    "Test_Records": 4997,
+    "Customer_Group_Overlap": 0
+}
